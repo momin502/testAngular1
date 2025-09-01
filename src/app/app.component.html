@@ -1,0 +1,14 @@
+<!-- <nav style="background-color: gold; padding: 10px;">
+  <a routerLink="" routerLinkActive="active" style="margin-right: 15px;color: black">Home</a>
+  <a routerLink="/about" routerLinkActive="active" style="margin-right: 15px;color: black">About</a>
+  <a routerLink="/shop" routerLinkActive="active" style="margin-right: 15px;color: black">Shop</a>
+  <a routerLink="/abcd" routerLinkActive="active" style="margin-right: 15px;color: black">Error</a>
+  <a routerLink="/contact" routerLinkActive="active" style="margin-right: 15px;color: black">Contact</a>
+</nav> -->
+
+<app-navbar *ngIf="isLogin"></app-navbar>
+
+<router-outlet></router-outlet>
+
+
+<app-footer  *ngIf="isLogin"></app-footer>
